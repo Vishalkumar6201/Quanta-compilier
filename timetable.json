@@ -1,0 +1,202 @@
+[
+    {
+        "batch": "CSE",
+        "subject": "math",
+        "faculty": "prof.praveen kumar",
+        "classroom": "101",
+        "day": "Monday",
+        "slot": "9-10"
+    },
+    {
+        "batch": "CSE",
+        "subject": "python",
+        "faculty": "sanjiv kumar",
+        "classroom": "104",
+        "day": "Monday",
+        "slot": "10-11"
+    },
+    {
+        "batch": "CSE",
+        "subject": "math",
+        "faculty": "prof.praveen kumar",
+        "classroom": "108",
+        "day": "Monday",
+        "slot": "11-12"
+    },
+    {
+        "batch": "CSE",
+        "subject": "itwd",
+        "faculty": "partiksha",
+        "classroom": "104",
+        "day": "Monday",
+        "slot": "1-2"
+    },
+    {
+        "batch": "CSE",
+        "subject": "itwd",
+        "faculty": "partiksha",
+        "classroom": "109",
+        "day": "Monday",
+        "slot": "2-3"
+    },
+    {
+        "batch": "CSE",
+        "subject": "chemistry",
+        "faculty": "arun kumar",
+        "classroom": "101",
+        "day": "Tuesday",
+        "slot": "9-10"
+    },
+    {
+        "batch": "CSE",
+        "subject": "chemistry",
+        "faculty": "arun kumar",
+        "classroom": "109",
+        "day": "Tuesday",
+        "slot": "10-11"
+    },
+    {
+        "batch": "CSE",
+        "subject": "english",
+        "faculty": "madhu",
+        "classroom": "108",
+        "day": "Tuesday",
+        "slot": "11-12"
+    },
+    {
+        "batch": "CSE",
+        "subject": "english",
+        "faculty": "madhu",
+        "classroom": "101",
+        "day": "Tuesday",
+        "slot": "1-2"
+    },
+    {
+        "batch": "CSE",
+        "subject": "python",
+        "faculty": "sanjiv kumar",
+        "classroom": "109",
+        "day": "Tuesday",
+        "slot": "2-3"
+    },
+    {
+        "batch": "CSE",
+        "subject": "python",
+        "faculty": "sanjiv kumar",
+        "classroom": "108",
+        "day": "Wednesday",
+        "slot": "9-10"
+    },
+    {
+        "batch": "CSE",
+        "subject": "python",
+        "faculty": "sanjiv kumar",
+        "classroom": "104",
+        "day": "Wednesday",
+        "slot": "10-11"
+    },
+    {
+        "batch": "CSE",
+        "subject": "itwd",
+        "faculty": "partiksha",
+        "classroom": "101",
+        "day": "Wednesday",
+        "slot": "11-12"
+    },
+    {
+        "batch": "CSE",
+        "subject": "python",
+        "faculty": "sanjiv kumar",
+        "classroom": "108",
+        "day": "Wednesday",
+        "slot": "1-2"
+    },
+    {
+        "batch": "CSE",
+        "subject": "chemistry",
+        "faculty": "arun kumar",
+        "classroom": "104",
+        "day": "Wednesday",
+        "slot": "2-3"
+    },
+    {
+        "batch": "CSE",
+        "subject": "chemistry",
+        "faculty": "arun kumar",
+        "classroom": "101",
+        "day": "Thursday",
+        "slot": "9-10"
+    },
+    {
+        "batch": "CSE",
+        "subject": "python",
+        "faculty": "sanjiv kumar",
+        "classroom": "108",
+        "day": "Thursday",
+        "slot": "10-11"
+    },
+    {
+        "batch": "CSE",
+        "subject": "python",
+        "faculty": "sanjiv kumar",
+        "classroom": "109",
+        "day": "Thursday",
+        "slot": "11-12"
+    },
+    {
+        "batch": "CSE",
+        "subject": "itwd",
+        "faculty": "partiksha",
+        "classroom": "104",
+        "day": "Thursday",
+        "slot": "1-2"
+    },
+    {
+        "batch": "CSE",
+        "subject": "math",
+        "faculty": "prof.praveen kumar",
+        "classroom": "104",
+        "day": "Thursday",
+        "slot": "2-3"
+    },
+    {
+        "batch": "CSE",
+        "subject": "chemistry",
+        "faculty": "arun kumar",
+        "classroom": "101",
+        "day": "Friday",
+        "slot": "9-10"
+    },
+    {
+        "batch": "CSE",
+        "subject": "chemistry",
+        "faculty": "arun kumar",
+        "classroom": "101",
+        "day": "Friday",
+        "slot": "10-11"
+    },
+    {
+        "batch": "CSE",
+        "subject": "english",
+        "faculty": "madhu",
+        "classroom": "104",
+        "day": "Friday",
+        "slot": "11-12"
+    },
+    {
+        "batch": "CSE",
+        "subject": "python",
+        "faculty": "sanjiv kumar",
+        "classroom": "109",
+        "day": "Friday",
+        "slot": "1-2"
+    },
+    {
+        "batch": "CSE",
+        "subject": "chemistry",
+        "faculty": "arun kumar",
+        "classroom": "109",
+        "day": "Friday",
+        "slot": "2-3"
+    }
+]
